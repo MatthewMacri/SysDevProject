@@ -1,137 +1,80 @@
-# Project/Inventory Management System
+![Inventory Management System](assets/banner.png)
+
+# Project / Inventory Management System
+
+> A web application built for a driveline-components manufacturer to track inventory, manage projects, and monitor shop-floor processes.
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+
+Team capstone for **System Development** at Vanier College.
+
+---
 
 ## Overview
-Our project focuses on developing a **Project/Inventory Management System** for -----. These companies operate in the **mechanical engineering industry**, specializing in designing and manufacturing driveline components such as gears, shafts, and related equipment for heavy industries like mining, oil and gas, and power generation.
 
-The primary goal is to create a **web application** that helps ----- manage inventory efficiently and monitor processes. 
+This system was built for a company in the **mechanical engineering industry** that designs and manufactures driveline components — gears, shafts, and related equipment for mining, oil & gas, and power generation. The goal: replace manual tracking with a **web application** that manages inventory efficiently and gives the team visibility into ongoing projects and processes.
 
-### Meeting Schedule
-- **Tuesdays** (12:00 PM - 2:00 PM) - System Development Class
-- **Mondays** (8:30 AM - 11:30 AM) - In-person meeting
-- Additional meetings as required
+## Preview
 
-### Tools & Collaboration
-- **Virtual Meetings:** Discord (for screen sharing and collaboration)
-- **Documentation:** Google Docs
-- **Code Repository:** GitHub
+![Login screen](assets/login-preview.jpg)
 
----
+## Features
 
-## Team Organization
-### Team Meetings
-- **Tuesdays (12:00 - 2:00 PM)** - Theory class of System Development
-- **Mondays (8:30 - 11:30 AM)** - Additional in-person meeting
-- **Supplementary meetings** scheduled as needed
+- 🔐 **Authentication** with login / logout and role-based access
+- 📦 **Inventory tracking** — add, update, and monitor stock of components
+- 🗂️ **Project management** — associate inventory and processes with projects
+- 📊 **Process monitoring** across the production workflow
+- 🧾 **CRUD** across the core data entities
+- 🎨 **Modern UI** built with Tailwind CSS and bundled by Vite
 
-### Repositories
-- **GitHub Repository:** [GitHub Link](#)  
-- **Google Drive:** [Drive Link](https://drive.google.com/drive/folders/1IKmMJHQ8GsyfiEsLtdMCoJcwRlNlh5Fj?usp=sharing)  
+## Tech Stack
 
-### Communication Strategy
-- **Primary communication:** Discord (Text and Voice Channels)
-- **Urgent updates:** SMS messaging
-- **Discussion organization:** Separate text channels on Discord (e.g., `#brainstorm` for ideas)
-- **Meeting discussions:** Discord voice channels
-- **Discord Invite:** [Join Server](https://discord.gg/qdcdxH8paM)
+| Layer | Tools |
+|-------|-------|
+| Backend | PHP (Laravel) |
+| Frontend | Blade templates, Tailwind CSS |
+| Build | Vite |
+| Database | MySQL |
+| Tooling | Composer, npm, PHPUnit |
 
----
+## Getting Started
 
-## Team Policies
-| Policy Number | Description |
-|--------------|-------------|
-| 1 | Always communicate with respect and professionalism. |
-| 2 | Ensure all tasks are completed by agreed deadlines. |
-| 3 | Actively participate in team meetings and discussions. |
-| 4 | Share progress updates regularly. |
-| 5 | Support team members when needed. |
-| 6 | Promote inclusivity and a welcoming environment. |
+```bash
+git clone https://github.com/MatthewMacri/SysDevProject.git
+cd SysDevProject
 
----
+# PHP / Laravel dependencies
+composer install
 
-## Responsibilities
-| Implementation Task | Assigned Member(s) |
-|--------------------|------------------|
-| **Back-end Development** | Tarek Abou Chahin, Matthew Macri |
-| **Front-end Development** | Matthew Veroutis |
-| **Database Management** | Kais Rafie |
+# Front-end dependencies & build
+npm install
+npm run dev
 
-*Note: Collaboration across domains is encouraged when needed.*
+# Environment & database
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
 
----
-
-## Client Contact
-- **Primary Contact:** Matthew Macri
-- **Reason:** Established relationship with the client, ensuring consistency and trust.
-- **Other members may attend meetings as needed.**
-
----
-
-## Project Plan
-Our **project plan** is structured based on the instructions and deadlines outlined in the course syllabus. Since some project tasks are unclear, we are actively communicating with instructors for clarification. 
-
-### Key Points:
-- Tasks assigned based on **skills, efficiency, and preference**.
-- Tasks may change based on evolving requirements.
-- Workload is balanced among all members to ensure fairness.
-- The project plan will be **revised before each deliverable** to optimize workflow.
-
-## How To Install
-As the project will be stored and run from a physical server that the company own, it will be compiled for efficiency purposes for enhancing access and saving space.
-
-### Check the Following Before Running the Project
-
-1. Check node existence by using `node -v`
-2. Check Node Package Manager using `npm -v`
-3. Install all dependencies using `npm install`
-
-#### Run the Project
-* **Note** `that you should always use the following command when testing the project is needed`
-Finally, use the command `npm run dev` to decompile the project and enjoy working on it!
-
-### -v Not Working
-That means the tools are not installed. Install [node.js](https://nodejs.org), download .msi for windows or .pkg for macOS, and try the commands again. if the `npm -v` is not working, that means the node.js is corrupt or incomplete, try installing [node.js](https://nodejs.org) again then try the command.
-
-### other errors
-If you encounter this error `npm WARN saveError ENOENT: no such file or directory, open '.../package.json'`, that means the `package.json` does not exist. It should exist, therefore try running `npm init` in the root and press enter for all prompts to keep the defaults or use `npm init -y` to skip the defaults. Your package.json should look like this for **now**:
-
-``` 
-{
-    "private": true,
-    "type": "module",
-    "scripts": {
-        "build": "vite build",
-        "dev": "vite"
-    },
-    "devDependencies": {
-        "@tailwindcss/vite": "^4.0.0",
-        "axios": "^1.8.2",
-        "concurrently": "^9.0.1",
-        "laravel-vite-plugin": "^1.2.0",
-        "tailwindcss": "^4.0.0",
-        "vite": "^6.2.4"
-    }
-}
+# Run
+php artisan serve        # http://localhost:8000
 ```
----
 
-## Conclusion
-This document serves as a **guideline** for our **Project/Inventory Management System**. With clear team roles, structured communication, and a well-defined plan, we aim for successful project completion while maintaining efficiency and teamwork.
+## Project Structure
 
-### TO DO
-* INCLUDE THE NAV BAR IN ALL OF THE VIEWS 
-* Creating the CRUDs functions
-* Connect views with crud functions
-* Transfer all HTML files to PHP 
-* Connecting the views together (FULL USER JOURNEY)
-* Create the server connection 
-* Log in (remember me button on the log in, remembers for a certain amount of time) & Log out  
-* 2FA (Google 2FA)
-* Set up .env and exclude it in the .gitignore
-* Export as PDF and QR code api 
-* Authorization and Authentication
-* SQL Injection prevention
-* Custom Errors 
-* Code annotation and unite testing
+```
+.
+├── app/            # Controllers, models, core logic
+├── resources/      # Blade views, CSS, JS
+├── routes/         # Web & API routes
+├── database/       # Migrations & seeders
+├── public/         # Entry point & assets
+└── config/         # Laravel configuration
+```
 
-## Future Implementation
-* Alerts in the calendar from gaant and kanban
+## Author
+
+**Matthew Macri** (team capstone) — [LinkedIn](https://www.linkedin.com/in/m-macri/) · [GitHub](https://github.com/MatthewMacri)
